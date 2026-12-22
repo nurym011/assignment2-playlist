@@ -2,7 +2,8 @@
 
 ## 1. What the program does
 
-This Java program models a small music app with artists, songs, and playlists. An artist stores fixed information, while a song stores its artist, duration, play count, and like count. The demonstration uses my playlists `in the car`, `east songs`, and `everydays`, with the artists and track names selected for this version of the project.
+This Java program models a small music app with artists, songs, and playlists. An artist stores fixed information, while a song stores its artist, duration, play count, and like count. The demonstration uses my playlists v car, east,
+and everydays, with the artists and track names selected for this version of the project.
 
 ### Demo artists
 
