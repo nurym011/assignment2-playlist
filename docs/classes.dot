@@ -1,0 +1,80 @@
+digraph UML {
+  graph [rankdir=LR, bgcolor="white", pad="0.25", nodesep="0.65", ranksep="1.0", splines=polyline, fontname="Arial"];
+  node [shape=plain, fontname="Arial"];
+  edge [fontname="Arial", fontsize=11, color="#333333", penwidth=1.5];
+
+  Artist [label=<
+    <TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="7" COLOR="#26364A">
+      <TR><TD BGCOLOR="#DCE8F5"><B>Artist</B></TD></TR>
+      <TR><TD ALIGN="LEFT" BORDER="1" SIDES="T">
+        - name: String {final}<BR ALIGN="LEFT"/>
+        - genre: String {final}<BR ALIGN="LEFT"/>
+        - debutYear: int {final}
+      </TD></TR>
+      <TR><TD ALIGN="LEFT" BORDER="1" SIDES="T">
+        + Artist(name: String, genre: String, debutYear: int)<BR ALIGN="LEFT"/>
+        + getName(): String<BR ALIGN="LEFT"/>
+        + getGenre(): String<BR ALIGN="LEFT"/>
+        + getDebutYear(): int<BR ALIGN="LEFT"/>
+        + isActiveIn(year: int): boolean<BR ALIGN="LEFT"/>
+        + toString(): String
+      </TD></TR>
+    </TABLE>
+  >];
+
+  Song [label=<
+    <TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="7" COLOR="#26364A">
+      <TR><TD BGCOLOR="#DCE8F5"><B>Song</B></TD></TR>
+      <TR><TD ALIGN="LEFT" BORDER="1" SIDES="T">
+        - title: String {final}<BR ALIGN="LEFT"/>
+        - artist: Artist {final}<BR ALIGN="LEFT"/>
+        - seconds: int {final}<BR ALIGN="LEFT"/>
+        - plays: int<BR ALIGN="LEFT"/>
+        - likes: int
+      </TD></TR>
+      <TR><TD ALIGN="LEFT" BORDER="1" SIDES="T">
+        + Song(title: String, artist: Artist, seconds: int)<BR ALIGN="LEFT"/>
+        + getTitle(): String<BR ALIGN="LEFT"/>
+        + getArtist(): Artist<BR ALIGN="LEFT"/>
+        + getSeconds(): int<BR ALIGN="LEFT"/>
+        + getPlays(): int<BR ALIGN="LEFT"/>
+        + getLikes(): int<BR ALIGN="LEFT"/>
+        + play(): void<BR ALIGN="LEFT"/>
+        + like(): boolean<BR ALIGN="LEFT"/>
+        + likeRate(): double<BR ALIGN="LEFT"/>
+        + duration(): String<BR ALIGN="LEFT"/>
+        + toString(): String
+      </TD></TR>
+    </TABLE>
+  >];
+
+  Playlist [label=<
+    <TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="7" COLOR="#26364A">
+      <TR><TD BGCOLOR="#DCE8F5"><B>Playlist</B></TD></TR>
+      <TR><TD ALIGN="LEFT" BORDER="1" SIDES="T">
+        - name: String {final}<BR ALIGN="LEFT"/>
+        - songs: Song[] {final}<BR ALIGN="LEFT"/>
+        - count: int
+      </TD></TR>
+      <TR><TD ALIGN="LEFT" BORDER="1" SIDES="T">
+        + Playlist(name: String, capacity: int)<BR ALIGN="LEFT"/>
+        + getName(): String<BR ALIGN="LEFT"/>
+        + getCount(): int<BR ALIGN="LEFT"/>
+        + getCapacity(): int<BR ALIGN="LEFT"/>
+        + add(s: Song): boolean<BR ALIGN="LEFT"/>
+        + get(index: int): Song<BR ALIGN="LEFT"/>
+        + remove(index: int): Song<BR ALIGN="LEFT"/>
+        + moveUp(index: int): boolean<BR ALIGN="LEFT"/>
+        + playAll(): void<BR ALIGN="LEFT"/>
+        + totalSeconds(): int<BR ALIGN="LEFT"/>
+        + mostPlayed(): Song<BR ALIGN="LEFT"/>
+        + getSongs(): Song[]<BR ALIGN="LEFT"/>
+        + toString(): String<BR ALIGN="LEFT"/>
+        + printReport(): void
+      </TD></TR>
+    </TABLE>
+  >];
+
+  Playlist -> Song [dir=both, arrowtail=odiamond, arrowhead=none, taillabel="0..*", headlabel="0..*", labeldistance=2.0, labelangle=25];
+  Song -> Artist [dir=both, arrowtail=none, arrowhead=vee, taillabel="0..*", headlabel="1", labeldistance=2.0, labelangle=25];
+}
