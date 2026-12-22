@@ -12,6 +12,7 @@ public class Main {
         Artist miyagiEndshpil = new Artist("Miyagi & Эндшпиль", "hip-hop", 0);
         Artist remDigga = new Artist("Рем Дигга", "hip-hop", 0);
         Artist ulukmanapo = new Artist("Ulukmanapo", "hip-hop", 0);
+        Artist nurym = new Artist("Nurym", "pop", 0);
 
         System.out.println(ernarAidar);
         System.out.println(toregaliToreali);
