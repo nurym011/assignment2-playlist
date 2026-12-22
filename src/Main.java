@@ -13,7 +13,6 @@ public class Main {
         Artist miyagiEndshpil = new Artist("Miyagi & Эндшпиль", "hip-hop", 0);
         Artist remDigga = new Artist("Рем Дигга", "hip-hop", 0);
         Artist ulukmanapo = new Artist("Ulukmanapo", "hip-hop", 0);
-        Artist unknownArtist = new Artist(null, null, 0);
 
         System.out.println(ernarAidar);
         System.out.println(toregaliToreali);
@@ -35,7 +34,7 @@ public class Main {
         Song qaitaOral = new Song("Qaita oral", vxsV, 0);
         Song tancuy = new Song("Танцуй", skriptonit, 0);
         Song bolme = new Song("Bolme", sadraddin, 182);
-        Song nameSong = new Song("nurym", sadraddin, 0);
+        Song nameSong = new Song("aitu", nurym, 0);
 
         Artist invalidArtist = new Artist(null, "   ", 1800);
         Song invalidSong = new Song("   ", null, -10);
@@ -48,7 +47,7 @@ public class Main {
         System.out.println(qaitaOral);
         System.out.println(tancuy);
         System.out.println(bolme);
-        System.out.println(nameSong);
+        System.out.println(aitu);
 
         System.out.println("\n=== Playlists ===");
         Playlist vCar = new Playlist("in the car", 6);
@@ -61,22 +60,17 @@ public class Main {
         vCar.add(bolme);
 
         east.add(qaitaOral);
-        east.add(aziatskayaEstetika);
         east.add(msJackson);
         east.add(tancuy);
 
         everydays.add(trinadtsatyi);
-        everydays.add(bolme);
-        everydays.add(nameSong);
-        everydays.add(fireMan);
+        everydays.add(aitu);
 
 
-        vCar.playAll();
         vCar.playAll();
         east.playAll();
         everydays.playAll();
 
-        fireMan.like();
         fireMan.like();
         aziatskayaEstetika.like();
         bolme.like();
@@ -95,18 +89,18 @@ public class Main {
         System.out.println("Song now at index 1: " + vCar.get(1).getTitle());
 
         Song removedSong = vCar.remove(3);
-        System.out.println("Removed from in the car: " + removedSong.getTitle());
+        System.out.println("Removed from in v car: " + removedSong.getTitle());
         System.out.println("The shared song is still in everydays: "
                 + (everydays.get(1) == bolme));
 
         Song mostPlayed = vCar.mostPlayed();
-        System.out.println("Most played in the car: " + mostPlayed.getTitle()
+        System.out.println("Most played in v car: " + mostPlayed.getTitle()
                 + " (" + mostPlayed.getPlays() + " plays)");
 
-        System.out.println("\n=== v car report ===");
+        System.out.println("\n=== in the car report ===");
         vCar.printReport();
 
-        System.out.println("\n=== east report ===");
+        System.out.println("\n=== east songs report ===");
         east.printReport();
 
         System.out.println("\n=== everydays report ===");
