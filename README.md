@@ -47,7 +47,7 @@ A `Song` can exist without a playlist, and the same `Song` object can belong to 
 
 ### One bug and how it was fixed
 
-I used AI to create a diagram, as doing it myself would have been difficult and time-consuming. I also used it to generate an attractive font for the README file, and there were times when I didn't understand the code structure, so I asked Gemini for help.
+I used AI to create a diagram, as doing it myself would have been difficult and time-consuming. I also used it to generate an attractive font for the README file, and there were times when I didn't understand the code structure, so I asked Gemini for help, and to get everything published on GitHub, I asked an AI for some help with the process.
 
 ## 4. AI use
 
